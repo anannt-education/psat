@@ -604,7 +604,7 @@ export const MOCK_FORM = {
           domain: "advanced-math",
           pool: "mock",
           difficulty: "stretch",
-          stem: "Q(t) = 50(0.5)^{t/2} models a quantity every t hours. Which is true?",
+          stem: "Q(t) = 50(0.5)^{t/2} models a quantity after t hours. Which is true?",
           choices: [
             "Q doubles every 2 hours.",
             "Q halves every 2 hours.",
@@ -680,7 +680,7 @@ export const MOCK_FORM = {
           stem: "A calculator shows 600 for 25% of 24. You should",
           choices: [
             "accept it",
-            "reject it: 0.25×24 is about 6, so 600 is off by a factor of 100",
+            "reject it: 0.25×24 is 6, so 600 is off by a factor of 100",
             "assume the units are percent twice",
             "take 24% of 25 instead without thinking",
           ],

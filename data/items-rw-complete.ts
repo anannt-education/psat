@@ -538,7 +538,7 @@ export const RW_COMPLETE_ITEMS: Item[] = [
     unitId: "RW2",
     domain: "information-ideas",
     pool: I,
-    stem: "Which pair is evidence that supports, rather than merely restates, the claim “the club grew”?",
+    stem: "Which quotation is evidence that supports, rather than merely restates, the claim “the club grew”?",
     choices: [
       "“The club grew a lot.”",
       "“Membership lists show 18 names in March and 31 in June.”",

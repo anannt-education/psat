@@ -204,7 +204,7 @@ export const SHELL_ITEMS: Item[] = [
     unitId: "RW5",
     domain: "craft-structure",
     pool: N,
-    stem: "In “a grave error,” context of a math key suggests grave means",
+    stem: "In the phrase “a grave error,” grave most nearly means",
     choices: ["a burial site", "serious", "humorous", "tiny"],
     correct: 1,
     rationales: ["Burial is the memorized-noun trap.", "Serious fits an error.", "Opposite.", "Opposite."],

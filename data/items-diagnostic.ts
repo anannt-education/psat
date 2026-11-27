@@ -316,7 +316,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
     domain: "info",
     skill: "command-of-evidence-text",
     difficulty: 3,
-    stem: "Which finding, if true, would most weaken the author\u2019s argument?",
+    stem: "Which finding, if true, would most weaken the authors\u2019 argument?",
     choices: [
       { id: "A", text: "A second lab replicated the result with a larger sample." },
       { id: "B", text: "The original sample excluded the very subgroup the policy would affect." },
@@ -333,8 +333,8 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
   },
   {
     id: "d-rw-17",
-    domain: "info",
-    skill: "central-ideas",
+    domain: "craft",
+    skill: "text-structure-purpose",
     difficulty: 1,
     stem: "Which choice best states the main purpose of the passage?",
     choices: [
@@ -356,7 +356,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
     domain: "expression",
     skill: "transitions",
     difficulty: 3,
-    stem: "The study has limitations. ______ it remains the best available evidence for this population.",
+    stem: "The study has limitations. ______, it remains the best available evidence for this population.",
     choices: [
       { id: "A", text: "In other words" },
       { id: "B", text: "Even so" },
@@ -596,7 +596,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
     domain: "expression",
     skill: "transitions",
     difficulty: 1,
-    stem: "The first trial was inconclusive. ______ a second trial, with tighter controls, is underway.",
+    stem: "The first trial was inconclusive. ______, a second trial, with tighter controls, is underway.",
     choices: [
       { id: "A", text: "Nevertheless" },
       { id: "B", text: "Specifically" },
@@ -836,7 +836,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
     domain: "expression",
     skill: "transitions",
     difficulty: 2,
-    stem: "The two models make similar predictions for 2030. ______ they diverge sharply after 2040.",
+    stem: "The two models make similar predictions for 2030. ______, they diverge sharply after 2040.",
     choices: [
       { id: "A", text: "By contrast" },
       { id: "B", text: "In addition" },
@@ -853,8 +853,8 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
   },
   {
     id: "d-rw-43",
-    domain: "info",
-    skill: "central-ideas",
+    domain: "craft",
+    skill: "text-structure-purpose",
     difficulty: 1,
     stem: "The main purpose of the passage is to",
     choices: [
@@ -956,7 +956,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
     domain: "conventions",
     skill: "boundaries",
     difficulty: 1,
-    stem: "After reviewing the evidence the panel ______ a unanimous recommendation.",
+    stem: "After reviewing the evidence, the panel ______ a unanimous recommendation.",
     choices: [
       { id: "A", text: "issued" },
       { id: "B", text: "issuing" },
@@ -1036,7 +1036,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
     domain: "expression",
     skill: "transitions",
     difficulty: 3,
-    stem: "The intervention worked in clinics. ______ it failed in schools, where attendance was irregular.",
+    stem: "The intervention worked in clinics. ______, it failed in schools, where attendance was irregular.",
     choices: [
       { id: "A", text: "Likewise" },
       { id: "B", text: "By the same token" },
@@ -1764,7 +1764,7 @@ const RAW_DIAGNOSTIC_ITEMS: DiagnosticRawItem[] = [
       { id: "D", text: "18\u03c0" },
     ],
     correct: "A",
-    explanation: "Arc length = (\u03b8/360) \u00d7 2\u03c0r = (60/360) \u00d7 12\u03c0 = 2\u03c0. Wait \u2014 2\u03c0r = 18\u03c0, times 1/6 = 3\u03c0.",
+    explanation: "Arc length = (\u03b8/360) \u00d7 2\u03c0r = (60/360) \u00d7 18\u03c0 = 3\u03c0.",
     passage: null,
     passageTitle: null,
     calculator: false,

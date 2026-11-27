@@ -83,7 +83,7 @@ export const MATH_COMPLETE_ITEMS: Item[] = [
     domain: "algebra",
     pool: I,
     stem: "A 2/3-metre ribbon is cut from a 2-metre length. How many metres remain?",
-    accepted: [4 / 3],
+    accepted: [4 / 3, 1.33],
     tolerance: 0.001,
     formatsNote: "Enter 4/3 or 1.33 (two decimals) or 1.333…",
     explanation: "2 − 2/3 = 6/3 − 2/3 = 4/3 metres.",
