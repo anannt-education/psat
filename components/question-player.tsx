@@ -1,5 +1,6 @@
 "use client"
 
+import { useLessonAnswer } from "@/lib/use-lesson-answer";
 import { useEffect, useMemo, useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
@@ -42,7 +43,7 @@ export function QuestionPlayer({
   compact,
 }: Props) {
   const { recordAttempt, track, state, quarantine } = useStudent()
-  const [answer, setAnswer] = useState("")
+  const [answer, setAnswer] = useLessonAnswer(item.id + ":answer", "");
   const [hintLevel, setHintLevel] = useState<0 | 1 | 2 | 3>(0)
   const [revealed, setRevealed] = useState(false)
   const [submitted, setSubmitted] = useState(false)
@@ -52,7 +53,6 @@ export function QuestionPlayer({
   const quarantined = state.quarantinedItemIds.includes(item.id)
 
   useEffect(() => {
-    setAnswer("")
     setHintLevel(0)
     setRevealed(false)
     setSubmitted(false)
